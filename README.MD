@@ -45,6 +45,7 @@ For at systemet fungerer korrekt, skal følgende tre filer placeres i den samme 
 - `filter_designer_main.py` (Hovedmenu / Launcher)
 - `sklphp.py` (Sallen-Key modul til Lavpas og Højpas)
 - `mfbp.py` (Multiple Feedback modul til Båndpas)
+- `spice_to_kicad10_filter.py` (Konverter SallenKey og Multiple Feedback SPIMCE fil til KiCad10)
 
 **VIGTIGT:** Start altid programmet ved at køre `activefilter.py`.
 
